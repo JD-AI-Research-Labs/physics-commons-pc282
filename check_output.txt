@@ -1,0 +1,8 @@
+n = 6, M = 8, seed = 282
+State distance identity and 6 single-qubit marginals passed.
+5 edges, 80 histories, each of probability 1/16.
+All conditional pairs maximally entangled within tolerance 1e-11.
+Local chain minimum = 1 over 65536 deterministic assignments.
+Sum of joint losses from the state = 0.768588783871
+Equation (1) upper bound on NS2 weight = 0.768588783871
+Fixed-cut locality for all POVMs is an asymptotic proof, unchecked by this example.
